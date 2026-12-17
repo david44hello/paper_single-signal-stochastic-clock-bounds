@@ -1,18 +1,27 @@
 # One Real Signal Reveals the Sharp Thermodynamic Cost of Stochastic Clocks
 
-**Author:** Dave Goel (ORCID: 0009-0008-7568-1943)  
-**Version:** `v1.04` (December 13, 2026)
+**Author:** Dave Goel (ORCID: [0009-0008-7568-1943](https://orcid.org/0009-0008-7568-1943))  
+**Version:** `v2` (First version: December 13, 2026; This version: December 17, 2026)  
+**Preprint (Zenodo, latest version):** [https://doi.org/10.5281/zenodo.25165965](https://doi.org/10.5281/zenodo.25165965)
 
 ## Abstract
 
-We establish sharp asymptotic dissipation coefficients and finite-cost bounds for stationary continuous-time Markov processes on standard Borel spaces with strongly continuous $L^2(\mu)$ semigroups, all-even state variables, and endpoint reversal divergence rate bounded by $\sigma$, inferred solely from a single bounded real readout $f(X_t)\in[-1,1]$. First, without subtracting short-time diffusivity $-2C'(0^+)$, we prove $\omega S(\omega)/2 \le (4/\pi^2)(\sigma/\omega) + C_0$ with $C_0 = \max_{0\le u\le\pi/2} 2(1+2u/\pi)\cos u \approx 2.316921$, yielding the optimal law $\sigma \ge (\pi^2/8 - o(1))\omega^2 S(\omega)$ across all fixed variances $V\in(0,1]$ even on continuous-diffusion binary switches where $-2C'(0^+)=+\infty$. Second, from one period $T=2\pi/\omega$ of $C(t)$ alone, four witnesses recover up to $(2-o(1))V\omega^2/\gamma$ for clean damped cosines uniformly as $V\to 0$ and remain positive down to low quality factors. Third, we prove concavity and an equilibrium slope contrast ($1/4$ local vs. $4/\pi^2$ global) for the frontier, bracketing the optimal intercept in $[1/2, 2.316922]$. Finally, three equilibrium examples delimit the scope under inertia or quantum coherence.
+We establish sharp asymptotic dissipation coefficients and finite-cost bounds for stationary continuous-time Markov processes on standard Borel spaces with strongly continuous L^2(mu) semigroups, all-even state variables, and endpoint reversal divergence rate bounded by sigma, inferred solely from a single bounded real readout f(X_t) in [-1, 1]. First, without subtracting short-time diffusivity -2C'(0+), we prove omega S(omega)/2 <= (4/pi^2)(sigma/omega) + C_0 with C_0 = max_{0 <= u <= pi/2} 2(1 + 2u/pi) cos u ~ 2.316921, yielding the optimal law sigma >= (pi^2/8 - o(1)) omega^2 S(omega) across all fixed variances V in (0, 1] even on continuous-diffusion binary switches where -2C'(0+) = +infinity. Second, from one period T = 2pi/omega of C(t) alone, four witnesses recover up to (2 - o(1)) V omega^2/gamma for clean damped cosines uniformly as V -> 0 and remain positive down to low quality factors. Third, we prove concavity and an equilibrium slope contrast (1/4 local vs. 4/pi^2 global) for the frontier, bracketing the optimal intercept in [1/2, 2.316922]. Finally, three equilibrium examples delimit the scope under inertia or quantum coherence. For finite irreducible Markov jump chains, the first result is verified in Lean.
+
+## Lean 4 Formalization
+
+For finite irreducible Markov jump chains, the first result is formalized in Lean 4 (zero custom axioms; checked with `lake comparator` using `nanoda 0.4.32`) at tag `v2.01`:  
+[https://github.com/david44hello/paper_single-signal-stochastic-clock-bounds/tree/v2.01/lean](https://github.com/david44hello/paper_single-signal-stochastic-clock-bounds/tree/v2.01/lean)
 
 ## Files
 
-- `clock_bounds_S014_v1.04_09fe0f89.pdf` — Preprint PDF (`18` pages, `v1.04`)
-- `clock_bounds_S014_v1.04.tex` — Self-contained LaTeX source (`v1.04`)
+- `single_signal_stochastic_clock_bounds_v2.pdf` — Preprint PDF (`18` pages, `v2`; MD5 `a25f421e79e405e8b156ebd13b87be9a`)
+- `single_signal_stochastic_clock_bounds_v2.tex` — Self-contained public LaTeX source (`v2`; MD5 `32c8c95e88044db6ce755f2c87068b4f`)
+- `clock_bounds_S014_v1.04_09fe0f89.pdf` — First-version preprint PDF (`18` pages, `v1.04`, also preserved at tag `v1.04`)
+- `clock_bounds_S014_v1.04.tex` — First-version LaTeX source (`v1.04`)
 - `clock-bounds-replay-v1.tar.gz` (`clock-bounds-replay-v1.tar.gz.sha256`) — Self-contained 384-bit interval-arithmetic and numerical replay archive (`18` checksummed files, SHA-256 `8c4b389fc855be84bd8ae0b46cab1a8d375387705352d0af65ec21b388518a69`)
 - `replay/` — Unpacked copy of `clock-bounds-replay-v1` (`verify.py`, `certify.py`, `clock_search.py`, `controls.py`, `evaluator.py`, `export_tables.py`, `SHA256SUMS`, `reference/`, and all 8 CSV tables in `tables/`)
+- `SHA256SUMS` — SHA-256 checksums for all tracked repository files
 
 ## Reproducing the 384-Bit Interval Checks and Tables
 
@@ -29,4 +38,4 @@ Both verification commands require Python 3.11+, NumPy, and SciPy (plus `python-
 
 ## Rights
 
-All rights reserved.
+© 2026 Dave Goel. All rights reserved for the paper, its LaTeX source, and the replay archive on `main`. The Lean 4 code at tag `v2.01` is licensed under the Apache License 2.0 (see `LICENSE` at that tag).
