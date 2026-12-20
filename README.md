@@ -1,8 +1,8 @@
 # One Real Signal Reveals the Sharp Thermodynamic Cost of Stochastic Clocks
 
 **Author:** Dave Goel (ORCID: [0009-0008-7568-1943](https://orcid.org/0009-0008-7568-1943))  
-**Version:** `v2` (First version: December 13, 2026; This version: December 17, 2026)  
-**Preprint (Zenodo, latest version):** [https://doi.org/10.5281/zenodo.25165965](https://doi.org/10.5281/zenodo.25165965)
+**Version:** `v3` (First version: December 13, 2026; This version: December 20, 2026; registry link added; mathematics unchanged)  
+**Preprint (Zenodo):** [v3: 10.5281/zenodo.25451939](https://doi.org/10.5281/zenodo.25451939) ([latest version: 10.5281/zenodo.25165965](https://doi.org/10.5281/zenodo.25165965))
 
 ## Abstract
 
@@ -10,13 +10,13 @@ We establish sharp asymptotic dissipation coefficients and finite-cost bounds fo
 
 ## Lean 4 Formalization
 
-For finite irreducible Markov jump chains, the first result is formalized in Lean 4 (zero custom axioms; checked with `lake comparator` using `nanoda 0.4.32`) at tag `v2.01`:  
+For finite irreducible Markov jump chains, the first result is formalized in Lean 4 (zero custom axioms; checked locally with `lake comparator` using `nanoda 0.4.32` and registered on Palomar at [`PALOMAR-2026-12-18-000044`](https://palomar-registry.org/entry?id=PALOMAR-2026-12-18-000044&version=1)) at tag `v2.01`:  
 [https://github.com/david44hello/paper_single-signal-stochastic-clock-bounds/tree/v2.01/lean](https://github.com/david44hello/paper_single-signal-stochastic-clock-bounds/tree/v2.01/lean)
 
 ## Files
 
-- `single_signal_stochastic_clock_bounds_v2.pdf` — Preprint PDF (`18` pages, `v2`; MD5 `a25f421e79e405e8b156ebd13b87be9a`)
-- `single_signal_stochastic_clock_bounds_v2.tex` — Self-contained public LaTeX source (`v2`; MD5 `32c8c95e88044db6ce755f2c87068b4f`)
+- `single_signal_stochastic_clock_bounds_v3.pdf` — Preprint PDF (`18` pages, `v3`; MD5 `f9b8633beac4ccc887e641c9959f9232`)
+- `single_signal_stochastic_clock_bounds_v3.tex` — Self-contained public LaTeX source (`v3`; MD5 `e5fd9e4ccb093cd731695ad33758c1c2`)
 - `clock_bounds_S014_v1.04_09fe0f89.pdf` — First-version preprint PDF (`18` pages, `v1.04`, also preserved at tag `v1.04`)
 - `clock_bounds_S014_v1.04.tex` — First-version LaTeX source (`v1.04`)
 - `clock-bounds-replay-v1.tar.gz` (`clock-bounds-replay-v1.tar.gz.sha256`) — Self-contained 384-bit interval-arithmetic and numerical replay archive (`18` checksummed files, SHA-256 `8c4b389fc855be84bd8ae0b46cab1a8d375387705352d0af65ec21b388518a69`)
